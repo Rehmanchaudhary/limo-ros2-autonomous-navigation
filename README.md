@@ -1,5 +1,7 @@
 # LIMO ROS 2 Autonomous Navigation
 
+[![ROS 2 Build](https://github.com/Rehmanchaudhary/limo-ros2-autonomous-navigation/actions/workflows/ros2-build.yml/badge.svg)](https://github.com/Rehmanchaudhary/limo-ros2-autonomous-navigation/actions/workflows/ros2-build.yml)
+
 Autonomous mapping and navigation for the AgileX LIMO robot on **ROS 2
 Humble**: a from-scratch URDF/Xacro robot description, Gazebo simulation
 with lidar, camera and IMU, online SLAM with `slam_toolbox`, goal
