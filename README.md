@@ -10,6 +10,10 @@ behaviour and a lidar safety monitor.
 
 ![System architecture](docs/architecture.svg)
 
+## Development status
+
+Robot description, Gazebo simulation and Nav2 navigation components are implemented, with unit tests and CI build verified. Full integrated Gazebo/Nav2 execution is undergoing validation, and hardware deployment on a physical LIMO has not been demonstrated.
+
 ## What is inside
 
 | Package | Contents |
