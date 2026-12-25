@@ -144,6 +144,7 @@ Humble, runs the unit tests, and validates the generated URDF.
   not manufacturer CAD; masses and inertias are engineering estimates.
 - Differential-drive mode only. Ackermann and mecanum modes need their
   own kinematics and controller configuration.
+- The full Gazebo/Nav2 stack has not yet been run end-to-end locally; unit tests and the CI build are verified, and simulation launch files are provided for that run.
 - Parameters are tuned for indoor simulation. Real-hardware runs need
   lidar extrinsics, odometry calibration and speed limits re-checked on
   the physical robot before autonomous operation.
